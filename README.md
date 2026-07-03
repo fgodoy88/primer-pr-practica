@@ -1,6 +1,6 @@
 # Primer PR Practica
 
-Este proyecto es un ejemplo simple para aprender a usar Git y GitHub a traves de Claude Code.
+Este proyecto es un ejemplo simple para aprender a usar Git y GitHub a través de Claude Code.
 
 ## Contenido
 
